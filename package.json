@@ -2,6 +2,9 @@
   "name": "solver24",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "dependencies": {
     "express": "^4.21.2",
     "js-combinatorics": "^0.5.4",
